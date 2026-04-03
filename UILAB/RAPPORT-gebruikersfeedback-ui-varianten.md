@@ -1,10 +1,3 @@
-> **Confluence**
->
-> - **Confluence Cloud (nieuwe editor):** typ `/markdown` en plak onderstaande inhoud vanaf de eerste kop (##), _of_ gebruik _Markdown importeren_ / plakken als de editor dat ondersteunt.
-> - **Oudere Confluence / Wiki Markup:** gebruik de bijlage onderaan dit document: kopieer het blok _Confluence Wiki Markup_ en plak via _Insert_ → _Markup_ → **Confluence Wiki** (indien beschikbaar).
-> - **Paginatitel in Confluence:** stel de paginatitel handmatig in (bijv. _Rapport gebruikersfeedback UI-varianten_); de eerste kop hieronder is bedoeld als hoofdkop _in_ de pagina.
-
----
 
 ## Rapport: gebruikersfeedback UI-varianten (terminalprototype)
 
