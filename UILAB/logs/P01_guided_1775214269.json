@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "session_id": "P01_guided_1775214269",
+    "participant_id": "P01",
+    "mode": "guided",
+    "started_at": "2026-04-03T11:04:29.776317+00:00",
+    "ended_at": "2026-04-03T11:04:43.944213+00:00",
+    "commands_used": 1,
+    "invalid_commands": 0,
+    "tasks_target": [
+      "enter_battle",
+      "spectate_once",
+      "open_collection",
+      "open_ai_settings"
+    ],
+    "tasks_completed": [],
+    "task_completion_rate": 0.0,
+    "event_count": 4
+  },
+  "events": [
+    {
+      "timestamp_utc": "2026-04-03T11:04:29.776818+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:04:29.776818+00:00",
+      "event_type": "session_start",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:04:43.944213+00:00",
+      "event_type": "command",
+      "payload": {
+        "space": "menu",
+        "text": "quit"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:04:43.944213+00:00",
+      "event_type": "session_end",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    }
+  ]
+}

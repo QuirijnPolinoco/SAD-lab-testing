@@ -1,0 +1,3 @@
+# Benchmark-generated SQLite data (exceeds GitHub 100 MB limit)
+recover/sqlite_recovery.bak
+recover/sqlite_recovery.db

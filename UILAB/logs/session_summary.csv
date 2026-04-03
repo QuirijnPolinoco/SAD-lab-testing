@@ -1,0 +1,3 @@
+session_id,participant_id,mode,started_at,ended_at,commands_used,invalid_commands,tasks_target,tasks_completed,task_completion_rate,event_count
+P03_tutorial_1775214083,P03,tutorial,2026-04-03T11:01:23.707436+00:00,2026-04-03T11:01:23.707436+00:00,1,0,"['enter_battle', 'spectate_once', 'open_collection', 'open_ai_settings']","['enter_battle', 'open_ai_settings', 'open_collection']",0.75,10
+P01_guided_1775214269,P01,guided,2026-04-03T11:04:29.776317+00:00,2026-04-03T11:04:43.944213+00:00,1,0,"['enter_battle', 'spectate_once', 'open_collection', 'open_ai_settings']",[],0.0,4

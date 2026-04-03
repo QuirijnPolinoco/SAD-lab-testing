@@ -1,0 +1,46 @@
+services:
+  redis:
+    image: redis:7.2-alpine
+    container_name: recovery_redis
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --appendfsync
+      - everysec
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  sqlite:
+    image: keinos/sqlite3:latest
+    container_name: recovery_sqlite
+    volumes:
+      - sqlite_data:/data
+      - ./:/app
+    working_dir: /app
+    command: sh -lc "sleep infinity"
+    restart: unless-stopped
+
+  benchmark:
+    build:
+      context: .
+      dockerfile: Dockerfile.benchmark
+    container_name: recovery_benchmark
+    depends_on:
+      - redis
+      - sqlite
+    volumes:
+      - ./:/app
+      - sqlite_data:/data
+    working_dir: /app
+    environment:
+      REDIS_HOST: redis
+      SQLITE_PATH: /data/sqlite_recovery.db
+    command: python benchmark_recovery.py --inside-docker
+
+volumes:
+  redis_data:
+  sqlite_data:

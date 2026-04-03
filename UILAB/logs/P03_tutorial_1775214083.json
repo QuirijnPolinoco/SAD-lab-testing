@@ -1,0 +1,107 @@
+{
+  "summary": {
+    "session_id": "P03_tutorial_1775214083",
+    "participant_id": "P03",
+    "mode": "tutorial",
+    "started_at": "2026-04-03T11:01:23.707436+00:00",
+    "ended_at": "2026-04-03T11:01:23.707436+00:00",
+    "commands_used": 1,
+    "invalid_commands": 0,
+    "tasks_target": [
+      "enter_battle",
+      "spectate_once",
+      "open_collection",
+      "open_ai_settings"
+    ],
+    "tasks_completed": [
+      "enter_battle",
+      "open_ai_settings",
+      "open_collection"
+    ],
+    "task_completion_rate": 0.75,
+    "event_count": 10
+  },
+  "events": [
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "tutorial_start",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "battle"
+      },
+      "space": "battle"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "cardcollection"
+      },
+      "space": "cardcollection"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "ai_settings"
+      },
+      "space": "ai_settings"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "space_entered",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "tutorial_end",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "session_start",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "command",
+      "payload": {
+        "space": "menu",
+        "text": "quit"
+      },
+      "space": "menu"
+    },
+    {
+      "timestamp_utc": "2026-04-03T11:01:23.707436+00:00",
+      "event_type": "session_end",
+      "payload": {
+        "space": "menu"
+      },
+      "space": "menu"
+    }
+  ]
+}
